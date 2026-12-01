@@ -115,6 +115,8 @@ h3 { font-family: ui-monospace,'Courier New',monospace; font-weight: 400; font-s
 .contact-grid > div { min-width: 0; }
 .section-label { margin-bottom: 30px; }
 .contact-grid h2 { font-size: 44px; font-weight: 700; line-height: 1.2; letter-spacing: -1px; }
+.contact-title-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.contact-sticker { display: block; width: 105px; height: auto; flex-shrink: 0; pointer-events: none; user-select: none; transform: rotate(6deg); filter: drop-shadow(0 8px 14px #0006); }
 .contact-intro > p:last-of-type { color: var(--muted); font-size: 15px; margin-top: 25px; }
 .contact-links { margin-top: 30px; }
 .contact-item { padding-block: 18px; border-bottom: 1px solid #333; }
@@ -148,11 +150,13 @@ h3 { font-family: ui-monospace,'Courier New',monospace; font-weight: 400; font-s
   .project-content { padding: 23px; }.project-summary > p { font-size: 15px; }.project-image { padding: 18px; }
   .about-content { gap: 45px; }.about-lead { font-size: 24px; }
   .contact-grid { gap: 60px; }
+  .contact-title-row { gap: 8px; }.contact-title-row h2 { font-size: 36px; }.contact-sticker { width: 72px; }
 }
 @media (max-width:760px) {
   .container { width: calc(100% - 40px); }.site-header { height: 80px; }.header-inner { width: calc(100% - 40px); }
   .wordmark { width: 62px; }.wordmark svg { width: 61px; }
   .hero-inner { padding-block: 96px 40px; }
+  .contact-sticker { width: 76px; }
   h1,.hero-role { font-size: 27px; line-height: 1.35; letter-spacing: -.6px; }h1 span { display: block; font-size: 24px; }
   .hero-role { font-size: 25px; margin-top: 14px; }.hero-description { font-size: 14px; margin-top: 24px; max-width: 280px; }
   .button { font-size: 12px; padding-inline: 14px; }
@@ -177,6 +181,7 @@ h3 { font-family: ui-monospace,'Courier New',monospace; font-weight: 400; font-s
 }
 @media (max-width:374px) {
   .container { width: calc(100% - 32px); }h1 { font-size: 25px; }h1 span { font-size: 22px; }.hero-role { font-size: 22px; }
+  .contact-sticker { width: 56px; }
   .interlude p { font-size: 50px; }.interlude-triangle { width: 330px; left: calc(50% - 165px); }.project-content { padding: 20px; }.filters { gap: 20px; }
 }
 @media (prefers-reduced-motion: reduce) {
