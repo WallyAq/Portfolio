@@ -3,4 +3,3 @@ dist/
 .sites-local/
 *.local
 *.tsbuildinfo
-test-results/
